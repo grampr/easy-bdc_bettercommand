@@ -1,0 +1,16 @@
+{
+    "id": "bettercommand",
+    "name": "Better Command",
+    "version": "1.0.0",
+    "author": "grampr",
+    "description": "引数・説明・Choice 対応のスラッシュコマンドブロックを追加します。",
+    "affectsStyle": false,
+    "affectsBlocks": true,
+    "minAppVersion": "1.1.0",
+    "tags": [
+        "command",
+        "slash",
+        "discord",
+        "app_commands"
+    ]
+}
